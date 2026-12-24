@@ -1,122 +1,133 @@
+
 <div align="center">
 
-# ⚡ HARISH K
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:020617,50:0F3B82,100:0284C7&text=HARISH%20K&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=CODE%20%7C%20CIRCUITS%20%7C%20INNOVATION&descAlignY=60&animation=fadeIn" width="100%"/>
 
-### BUILDING THE FUTURE THROUGH CODE & CIRCUITS
+### ECE STUDENT  •  ASPIRING JAVA FULL STACK DEVELOPER
 
-**Java Full Stack Developer (Aspiring) | ECE Engineer | Tech Innovator**
+Building intelligent solutions at the intersection of software and electronics.
 
-<br>
-
-[LinkedIn](https://www.linkedin.com/in/harish-k-331a8b33a/) •
-[GitHub](https://github.com/Harishkarthi07)
-
-<br>
-
-`LEARN` • `BUILD` • `INNOVATE`
+[LinkedIn](https://www.linkedin.com/in/harish-k-331a8b33a/) · [GitHub](https://github.com/Harishkarthi07)
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## `01` / ABOUT ME
 
-I'm **Harish K**, a third-year Electronics and Communication Engineering student passionate about combining software engineering with electronics.
+Hi, I'm **Harish K** — an Electronics and Communication Engineering student passionate about software development, AI and emerging technologies.
 
 - 🎓 R P Sarathy Institute of Technology
-- 📅 Expected Graduation: 2028
-- 💻 Career Goal: Java Full Stack Developer
-- 🤖 Exploring AI, LLM Integration and RAG
-- ⚡ Interested in VLSI, Embedded Systems and Robotics
+- 📚 B.E. Electronics & Communication Engineering
+- 🎯 Expected Graduation: 2028
+- 💻 Career Direction: Java Full Stack Development
+- 🤖 Exploring AI, LLMs and RAG
+- ⚡ Exploring VLSI, Embedded Systems and IoT
 
-> I don't just want to use technology. I want to build it.
-
----
-
-## 🧠 MY TECHNICAL DOMAINS
-
-### 01 — SOFTWARE ENGINEERING
-
-| Technology | Focus |
-|---|---|
-| Java | Programming & OOP |
-| HTML / CSS | Web Development |
-| JavaScript | Frontend Development |
-| React | Learning |
-| Spring Boot | Learning |
-| SQL | Database Fundamentals |
-
-### 02 — ARTIFICIAL INTELLIGENCE
-
-- AI-powered applications
-- Gemini API integration
-- LLM-based applications
-- Retrieval-Augmented Generation (RAG)
-- Intelligent web applications
-
-### 03 — CORE ELECTRONICS
-
-| Domain | Focus |
-|---|---|
-| VLSI | Chip Design |
-| Embedded Systems | Microcontrollers |
-| ESP32 | IoT Projects |
-| Digital Electronics | Logic Design |
-| Robotics | Intelligent Systems |
+**My approach:** Learn deeply. Build practically. Innovate continuously.
 
 ---
 
-## 🚀 PROJECT SHOWCASE
+## `02` / TECHNOLOGY STACK
 
-### 💻 SOFTWARE PROJECTS
+<div align="center">
 
-**01. Buy Bazzar — AI Shopping Assistant**
+### SOFTWARE ENGINEERING
 
-An AI-powered shopping platform concept.
+<img src="https://skillicons.dev/icons?i=java,html,css,js,react,spring,mysql,git,github,vscode&theme=dark" />
 
-**02. Gold Price Analytics Dashboard**
+### AI & INTELLIGENT SYSTEMS
 
-A web-based gold price analytics project.
+<img src="https://skillicons.dev/icons?i=python,firebase&theme=dark" />
 
-**03. Watch Media**
+AI API Integration • LLM Applications • RAG Exploration
 
-A media browsing web application.
+### CORE ELECTRONICS
 
-**04. Weather & Calculator**
+`VLSI`　`Verilog`　`ESP32`　`Embedded Systems`　`IoT`　`Robotics`
 
-Small web development projects.
-
-### ⚡ HARDWARE & INNOVATION
-
-**05. Smart Helmet — Intelligent Road Safety**
-
-An innovative helmet concept exploring human and animal detection, rider alerts and automatic braking assistance.
-
-**06. UYIR — Intelligent Emergency Coordination**
-
-An emergency coordination concept connecting accident victims, emergency contacts and responders.
+</div>
 
 ---
 
-## 🛠️ CURRENT LEARNING JOURNEY
+## `03` / SELECTED PROJECTS
+
+| PROJECT | DOMAIN |
+|:--|:--|
+| 🛒 Buy Bazzar | AI Shopping Assistant |
+| 🥇 Gold Price Analytics | Web Analytics |
+| 🎬 Watch Media | Web Development |
+| 🪖 Smart Helmet | Embedded + AI |
+| 🆘 UYIR | Emergency Technology |
+| 🌦️ Weather | JavaScript |
+
+### Innovation Focus
+
+**SMART HELMET**
+
+Exploring intelligent human and animal detection, rider alerts and automatic braking assistance.
+
+**UYIR — Intelligent Emergency Coordination**
+
+An emergency response concept connecting accident victims, contacts and emergency responders.
+
+---
+
+## `04` / CURRENT LEARNING PATH
 
 ```text
-JAVA PROGRAMMING
-       |
-       v
-OBJECT-ORIENTED PROGRAMMING
-       |
-       v
-DATA STRUCTURES & ALGORITHMS
-       |
-       v
+JAVA & OOP
+    |
+    v
+DSA + PROBLEM SOLVING
+    |
+    v
 SQL + SPRING BOOT
-       |
-       v
+    |
+    v
 REACT + FULL STACK
-       |
-       v
+    |
+    v
 AI + LLM + RAG
-       |
-       v
-INDUSTRY-READY ENGINEER
+    |
+    v
+SOFTWARE ENGINEERING
+```
+
+Parallel exploration:
+
+`VLSI` → `EMBEDDED` → `IoT` → `ROBOTICS`
+
+---
+
+## `05` / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Harishkarthi07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harishkarthi07&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Harishkarthi07&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## `06` / LET'S CONNECT
+
+<div align="center">
+
+Interested in technology, collaboration, internships and building meaningful projects.
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harish-k-331a8b33a/)
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harishkarthi07)
+
+### BUILD • EXPLORE • INNOVATE
+
+*The future belongs to those who build it.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F3B82,100:020617&height=110&section=footer" width="100%"/>
+
+</div>
